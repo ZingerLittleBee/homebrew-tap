@@ -1,5 +1,5 @@
 cask "dockerman" do
-  version "6.4.2"
+  version "6.4.3"
   sha256 :no_check
 
   on_arm do
